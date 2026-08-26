@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una sorpresa para usted ♥</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="experiencia">
+
+
+        <!-- ==============================
+                  PANTALLA INICIAL
+        ================================= -->
+
+        <section id="inicio" class="pantalla pantalla-inicio">
+
+            <div class="contenido-inicio">
+
+                <p class="etiqueta">
+                    SOLO PARA USTED
+                </p>
+
+                <div class="candado-fecha">
+
+                    <div class="arco"></div>
+
+                    <div class="cuerpo">
+
+                        <span class="mini-corazon">
+                            ♥
+                        </span>
+
+                        <div class="combinacion">
+
+                            <!-- DÍA -->
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="0"
+                                    aria-label="Aumentar primer número del día"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-0">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="0"
+                                    aria-label="Disminuir primer número del día"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="1"
+                                    aria-label="Aumentar segundo número del día"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-1">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="1"
+                                    aria-label="Disminuir segundo número del día"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+
+                            <span class="separador">
+                                •
+                            </span>
+
+
+                            <!-- MES -->
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="2"
+                                    aria-label="Aumentar primer número del mes"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-2">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="2"
+                                    aria-label="Disminuir primer número del mes"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="3"
+                                    aria-label="Aumentar segundo número del mes"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-3">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="3"
+                                    aria-label="Disminuir segundo número del mes"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+
+                            <span class="separador">
+                                •
+                            </span>
+
+
+                            <!-- AÑO -->
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="4"
+                                    aria-label="Aumentar primer número del año"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-4">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="4"
+                                    aria-label="Disminuir primer número del año"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+
+                            <div class="grupo-numero">
+
+                                <button
+                                    type="button"
+                                    class="subir"
+                                    data-posicion="5"
+                                    aria-label="Aumentar segundo número del año"
+                                >
+                                    ▲
+                                </button>
+
+                                <span class="digito" id="numero-5">
+                                    0
+                                </span>
+
+                                <button
+                                    type="button"
+                                    class="bajar"
+                                    data-posicion="5"
+                                    aria-label="Disminuir segundo número del año"
+                                >
+                                    ▼
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <p class="texto-candado">
+                            Ingrese nuestra combinación
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <h1>
+                    Antes de continuar...
+                </h1>
+
+
+                <p class="mensaje-inicio">
+
+                    Hay una fecha que abre esta pequeña sorpresa.
+
+                    <span class="frase-especial">
+                        Usted sabe cuál es... ♥
+                    </span>
+
+                </p>
+
+
+                <button id="desbloquear" type="button">
+                    Desbloquear
+                </button>
+
+
+                <p
+                    id="mensaje-error"
+                    aria-live="polite"
+                ></p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==============================
+                 PANTALLA DE BÚSQUEDA
+        ================================= -->
+
+        <section
+            id="busqueda"
+            class="pantalla oculto"
+        >
+
+            <div class="texto-busqueda">
+
+                <p class="etiqueta-busqueda">
+                    NO TODO SE ENCUENTRA A SIMPLE VISTA
+                </p>
+
+                <h2>
+                    Ahora encuéntrela...
+                </h2>
+
+                <p>
+                    Hay algo para usted escondido en algún lugar.
+                    Mueva el cursor lentamente.
+                </p>
+
+            </div>
+
+
+            <div class="escenario-busqueda">
+
+                <span class="pista pista-uno">
+                    Está cerca...
+                </span>
+
+                <span class="pista pista-dos">
+                    ♥
+                </span>
+
+                <span class="pista pista-tres">
+                    Algo bonito lo está esperando
+                </span>
+
+
+                <div id="regalo-escondido">
+
+                    <div class="caja-regalo">
+
+                        <div class="tapa-regalo">
+
+                            <div class="lazo">
+
+                                <span class="lazo-izquierdo"></span>
+
+                                <span class="nudo-lazo"></span>
+
+                                <span class="lazo-derecho"></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="base-regalo">
+
+                            <div class="cinta-regalo"></div>
+
+                            <span class="sello-regalo">
+                                ♥
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        id="encontre-regalo"
+                        type="button"
+                    >
+                        La encontré
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div id="luz-linterna"></div>
+
+            <div id="oscuridad"></div>
+
+            <div id="cursor-luz"></div>
+
+
+            <p id="pista-inferior">
+                Hay algo escondido en la oscuridad...
+            </p>
+
+        </section>
+
+
+
+        <!-- ==============================
+             PANTALLA DE LA CAJA ENCONTRADA
+        ================================= -->
+
+        <section
+            id="regalo"
+            class="pantalla oculto"
+        >
+
+            <div class="contenido-regalo">
+
+                <p class="etiqueta-regalo">
+                    ENCONTRADA ♥
+                </p>
+
+
+                <h2>
+                    Era para usted.
+                </h2>
+
+
+                <p class="mensaje-regalo">
+                    Y esto apenas empieza...
+                </p>
+
+
+                <!-- PRIMERA CAJA -->
+
+                <div
+                    class="caja-final"
+                    id="caja-principal"
+                >
+
+                    <div
+                        class="tapa-final"
+                        id="tapa-principal"
+                    >
+
+                        <div class="lazo-final">
+
+                            <span class="lazo-final-izquierdo"></span>
+
+                            <span class="nudo-final"></span>
+
+                            <span class="lazo-final-derecho"></span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="base-final">
+
+                        <div class="cinta-final"></div>
+
+                        <span class="sello-final">
+                            ♥
+                        </span>
+
+                    </div>
+
+
+                    <!-- SEGUNDA CAJITA -->
+
+                    <div
+                        class="segunda-caja"
+                        id="segunda-caja"
+                        role="button"
+                        tabindex="0"
+                        aria-label="Abrir la segunda caja"
+                    >
+
+                        <div class="tapa-segunda"></div>
+
+
+                        <div class="base-segunda">
+
+                            <span class="corazon-segunda">
+                                ♥
+                            </span>
+
+                        </div>
+
+
+                        <!-- SOBRE -->
+
+                        <div
+                            class="sobre-secreto"
+                            id="sobre-secreto"
+                            role="button"
+                            tabindex="0"
+                            aria-label="Abrir el sobre"
+                        >
+
+
+                            <!-- CARTA -->
+
+                            <div
+                                class="carta-secreta"
+                                id="carta-secreta"
+                            >
+
+                                <p class="carta-etiqueta">
+                                    PARA USTED ♥
+                                </p>
+
+
+                                <h3>
+                                    Efer. Mi amor.
+                                </h3>
+
+
+                                <p>
+                                    Quería darle algo que pudiera abrir poco a poco,
+                                    porque hay sentimientos que tampoco caben de golpe
+                                    en solo unas cuantas palabras.
+                                </p>
+
+
+                                <p>
+                                    Me gusta saber que, entre tantos días comunes,
+                                    entre tantos días especiales, existe usted.
+                                    Que puedo pensarlo de repente y sonreír,
+                                    extrañarlo incluso después de haber hablado con usted,
+                                    imaginar sus abrazos, sus besos aún frente a la distancia
+                                    y seguir encontrando razones nuevas para querer tenerlo cerca.
+                                </p>
+
+
+                                <p>
+                                    Sé que lo nuestro no siempre ha sido sencillo.
+                                    Hemos tenido distancia de por medio, días en los que
+                                    nos hemos entendido menos de lo que quisiéramos,
+                                    peleas, enojos y momentos que probablemente ninguno
+                                    de los dos habría querido vivir.
+                                </p>
+
+
+                                <p>
+                                    Pero incluso después de todo eso, hay algo en mí
+                                    que sigue encontrándolo a usted. Sigo amándolo,
+                                    sigo extrañándolo y sigo sintiendo ese amor que,
+                                    aún cuando se enoja, se lastima o se cansa,
+                                    no ha sabido simplemente desaparecer.
+                                </p>
+
+
+                                <p>
+                                    Y quizá eso también forma parte de amar a alguien:
+                                    saber que no todo será perfecto y, aún así,
+                                    descubrir que el corazón todavía ama.
+                                    El mío, después de tantas vueltas, sigue teniendo
+                                    un lugar que reconoce perfectamente cuando
+                                    se trata de usted.
+                                </p>
+
+
+                                <p>
+                                    Sospecho en todo caso, que usted hizo trampa, porque encontró
+                                    la forma de robar mi corazón con tan solo unas palabras,
+                                    con tan solo una mirada. Y después de todo este tiempo,
+                                    todavía consigue hacer cosas que me recuerdan por qué
+                                    terminó siendo tan importante para mí.
+                                </p>
+
+
+                                <p>
+                                    Así que esta cajita no guarda algo costoso ni perfecto.
+                                    Guarda mi tiempo, mi intención, mi amor y una pequeña parte
+                                    de todo eso que tantas veces quisiera poder entregarle
+                                    directamente con mis propias manos.
+                                </p>
+
+
+                                <p class="firma-carta">
+                                    Con muchísimo amor,<br>
+                                    alguien que lo ama y lo adora demasiado día con día. ♥
+                                </p>
+
+
+                                <!-- BOTÓN HACIA LOS CUPONES -->
+
+                                <button
+                                    id="ver-cupones"
+                                    type="button"
+                                    class="boton-carta-final"
+                                >
+                                    Todavía queda algo... ♥
+                                </button>
+
+                            </div>
+
+
+                            <div class="solapa-sobre"></div>
+
+
+                            <div class="cuerpo-sobre">
+
+                                <span class="sello-sobre">
+                                    ♥
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    id="abrir-primera-caja"
+                    type="button"
+                >
+                    Abrir la caja
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==============================
+                     CUPONES
+        ================================= -->
+
+        <section
+            id="cupones"
+            class="pantalla pantalla-cupones oculto"
+        >
+
+            <div class="contenido-cupones">
+
+                <p class="etiqueta-cupones">
+                    UNOS PEQUEÑOS VALES PARA USTED ♥
+                </p>
+
+
+                <h2>
+                    Para cuando quiera reclamar algo bonito.
+                </h2>
+
+
+                <p class="introduccion-cupones">
+                    Porque algunas cosas merecen poder pedirse
+                    más de una vez.
+                </p>
+
+
+                <div class="lista-cupones">
+
+
+                    <!-- CUPÓN 01 -->
+
+                    <article
+                        class="cupon"
+                        data-cupon="1"
+                    >
+
+                        <p class="numero-cupon">
+                            <span class="icono-cupon abrazo">♡</span>
+                            CUPÓN 01
+                        </p>
+
+
+                        <h3>
+                            Un abrazo largo
+                        </h3>
+
+
+                        <p class="descripcion-cupon">
+                            De esos en los que no pienso
+                            soltarlo primero.
+                        </p>
+
+
+                        <button
+                            type="button"
+                            class="canjear-cupon"
+                        >
+                            Canjear este cupón
+                        </button>
+
+
+                        <span class="sello-canjeado">
+                            CANJEADO ♥
+                        </span>
+
+                    </article>
+
+
+
+                    <!-- CUPÓN 02 -->
+
+                    <article
+                        class="cupon"
+                        data-cupon="2"
+                    >
+
+                        <p class="numero-cupon">
+                            <span class="icono-cupon llamada">◉</span>
+                            CUPÓN 02
+                        </p>
+
+
+                        <h3>
+                            Una videollamada solo para usted
+                        </h3>
+
+
+                        <p class="descripcion-cupon">
+                            Para vernos, olvidarnos del peso del día, hablar de cualquier cosa
+                            y hacer que la distancia moleste
+                            un poquito menos.
+                        </p>
+
+
+                        <button
+                            type="button"
+                            class="canjear-cupon"
+                        >
+                            Canjear este cupón
+                        </button>
+
+
+                        <span class="sello-canjeado">
+                            CANJEADO ♥
+                        </span>
+
+                    </article>
+
+
+
+                    <!-- CUPÓN 03 -->
+
+                    <article
+                        class="cupon"
+                        data-cupon="3"
+                    >
+
+                        <p class="numero-cupon">
+                            <span class="icono-cupon besos">♥</span>
+                            CUPÓN 03
+                        </p>
+
+
+                        <h3>
+                            Una dosis de besos
+                        </h3>
+
+
+                        <p class="descripcion-cupon">
+                            La cantidad queda sin especificar...
+                            porque probablemente terminaría
+                            perdiendo la cuenta.
+                        </p>
+
+
+                        <button
+                            type="button"
+                            class="canjear-cupon"
+                        >
+                            Canjear este cupón
+                        </button>
+
+
+                        <span class="sello-canjeado">
+                            CANJEADO ♥
+                        </span>
+
+                    </article>
+
+
+
+                    <!-- CUPÓN 04 -->
+
+                    <article
+                        class="cupon"
+                        data-cupon="4"
+                    >
+
+                        <p class="numero-cupon">
+                            <span class="icono-cupon antojo">✦</span>
+                            CUPÓN 04
+                        </p>
+
+
+                        <h3>
+                            Su antojo favorito
+                        </h3>
+
+
+                        <p class="descripcion-cupon">
+                            Una excusa completamente válida
+                            para consentirlo con algo
+                            que se le antoje.
+                        </p>
+
+
+                        <button
+                            type="button"
+                            class="canjear-cupon"
+                        >
+                            Canjear este cupón
+                        </button>
+
+
+                        <span class="sello-canjeado">
+                            CANJEADO ♥
+                        </span>
+
+                    </article>
+
+                </div>
+
+
+                <!-- CIERRE -->
+
+                <div class="cierre-sorpresa">
+
+                    <p>
+                        Y aunque ya no queden más cajas...
+                    </p>
+
+
+                    <h3>
+                        ¡Quiero que sepa que lo amo!
+                    </h3>
+
+
+                    <button
+                        id="abrir-de-nuevo"
+                        type="button"
+                    >
+                        Abrir de nuevo
+                    </button>
+
+
+                    <span>
+                        Los cupones se reinician al volver a empezar.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
